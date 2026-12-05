@@ -1,0 +1,12 @@
+# Secrets and local environment — never commit these
+.env
+.env.*
+!.env.example
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local run artifacts
+*.log
